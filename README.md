@@ -1,41 +1,26 @@
-# Hi there <img src="https://raw.githubusercontent.com/verma-anushka/verma-anushka/master/gifs/wave.gif" width="30px"> , I'm Fatima 🧚🏻‍♀️
+class FatimaDehghan:
 
-```js
-var status = 
-{ 
-  learning : ['Magnetic resonance imaging (MRI)', 'Data Science'],
-  interests: ['Medical Imaging', 'Computer Vision', 'Machine Learning', 'Deep Learning']
-}
+    def __init__(self):
+        self.name = "Fatima Dehghan"
+        self.location = "Victoria, BC, Canada"
+        self.education = "MEng | University of Victoria"
 
-const skills = 
-{
-  languages :['Python', 'JAVA', 'MATLAB', 'C/C++', 'HTML', 'CSS', 'PHP', 'LATEX'],
-  
-  ide       :['Vs Code', 'PyCharm', 'Jupyter Notebook', 'Android Studio', 'Intellij Idea', 'MATLAB, 
-              QT Designer', 'Adobe Dreamweaver'],
-  
-  libraries :['Tensorflow', 'Keras', 'Pytorch', 'OpenCV', 'Numpy', 'Pandas', 'Sklearn', 'Seaborn', 'Matplotlib'],
-  
-  databases :['Sqlite', 'MySql', 'Microsoft SQL Server']
-}
+        self.interests = [
+            "Artificial Intelligence",
+            "Machine Learning",
+            "Deep Learning",
+            "Computer Vision",
+            "Data Science",
+            "Medical Imaging"
+        ]
 
-const nando = 
-{
-  bio: 'a current master student and researcher at University of Victoria majoring in Mechanical Engineering.',
-  
-  challenge: `100 Days of Code in Python`,
-  
-  more: [
-    `I'm a passionate developer and a pianist who is drinking all coffee in Victoria, BC`,
-    `You can talk to me in English, Persian, Turkish and Korean`,
-    `Currently, I'm learning many cool things on Coursera`,
-    `Ask me about anything, I am happy to help :)`,
-     ]
-}
-```
+        self.research = "American Sign Language Recognition"
+        self.languages = ["English", "Persian", "Turkish", "Korean"]
+        self.open_to_work = True
 
-## How to reach me:
+    def say_hi(self):
+        print("Thanks for stopping by! Let's build something meaningful.")
 
-[![GITHUB](https://camo.githubusercontent.com/439d559885a8195d5a91a92f8a72e29767e011b9a15933e26f28a0b551c5706d/68747470733a2f2f696d672e69636f6e73382e636f6d2f627562626c65732f35302f3030303030302f6769746875622e706e67)](https://github.com/PatimaDA)
-[![LINKEDIN](https://camo.githubusercontent.com/4710c8417adc9fc1e9fe4b44a7f6b2451d053cdfc0ac97550b67dc268973b14e/68747470733a2f2f696d672e69636f6e73382e636f6d2f627562626c65732f35302f3030303030302f6c696e6b6564696e2e706e67)](https://www.linkedin.com/in/patimada/)
-[![INSTAGRAM](https://camo.githubusercontent.com/006011b1867986aeca5e91558cb03943899ae9c38546b79ca803424c0a0f6ee4/68747470733a2f2f696d672e69636f6e73382e636f6d2f627562626c65732f35302f3030303030302f696e7374616772616d2e706e67)](https://www.instagram.com/fatimadhghn/)
+
+fatima = FatimaDehghan()
+fatima.say_hi()
