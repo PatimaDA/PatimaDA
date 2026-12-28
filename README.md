@@ -72,6 +72,7 @@ fatima.say_hi()
 ![Git](https://img.shields.io/badge/Git-69617E?style=flat-square&logo=git&logoColor=white)
 ![GitHub](https://img.shields.io/badge/GitHub-69617E?style=flat-square&logo=github&logoColor=white)
 ![VS Code](https://img.shields.io/badge/VS%20Code-69617E?style=flat-square)
+![Pycharm](https://img.shields.io/badge/pycharm-69617E?style=flat-square&logo=pycharm&logoColor=white)
 ![Jupyter](https://img.shields.io/badge/Jupyter-69617E?style=flat-square&logo=jupyter&logoColor=white)
 ![Linux](https://img.shields.io/badge/Linux-69617E?style=flat-square&logo=linux&logoColor=white)
 
